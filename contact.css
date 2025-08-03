@@ -1,0 +1,80 @@
+header{
+    position: sticky;
+    top: 0px;
+    background-color: white;
+}
+.nav-link{
+    font-size: 16px;
+    font-weight: 600;
+}
+.nav-link:hover{
+    color: orange;
+    border-bottom: 3px solid orange;
+}
+#about{
+    color: orangered;
+    border-bottom: 2px solid orangered;
+}
+span{
+    color: orangered;
+}
+input{
+    width: 500px;
+    height: 50px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    border: 2px solid lightgrey;
+    padding: 10px;
+}
+.container{
+    display: flex;
+    flex-wrap: wrap;
+}
+#bg{
+    background-image: linear-gradient(to bottom , white,orange);
+}
+button{
+    padding: 10px;
+    font-weight: 700;
+    background-color: orangered;
+    color: white;
+    border: 0;
+}
+#height{
+    height: 300px;
+    
+}
+strong{
+    margin-bottom: 50px;
+}
+#border{
+    border-radius: 20px;
+    border: 3px solid lightgrey;
+    background-color: rgba(211, 211, 211, 0.345);
+}
+#code{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+#foot{
+    display: flex;
+    flex-wrap: wrap;
+    border-bottom: 2px solid orangered;
+}
+#footer{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+#footer{
+   background-color: rgba(211, 211, 211, 0.445);
+}
+#foot h6{
+    color: gray;
+}
+#foot h6:hover{
+    color: black;
+}

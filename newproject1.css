@@ -1,0 +1,152 @@
+
+header{
+    position: sticky;
+    top: 0px;
+    background-color: white;
+}
+#about{
+    color: orangered;
+    border-bottom: 2px solid orangered;
+}
+.nav-link{
+    font-size: 16px;
+    position: sticky;
+    top: 0px;
+    background-color: white;
+    font-weight: 600;
+}
+.nav-link:hover{
+    color: orange;
+    border-bottom: 3px solid orange;
+}
+.banner{
+    height: 100vh;
+    background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.989), rgba(255, 255, 255, 0.019)), url("page1images/banner2.png");
+
+}
+.banner, h1 ,p{
+    text-align: center;
+}
+.banner h1{
+    font-weight: 900;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+}
+.banner,p{
+    font-size: 20px;
+    width: 100%;
+}
+.row img{
+    width: 200px;
+    height: 200px;
+}
+#down{
+    margin-top: 350px;
+}
+.part {
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.part h1{
+    width: 100%;
+    font-weight: 900;
+}
+.parts{
+    display: flex;
+    flex-wrap: nowrap;
+    height: 500px;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 2px solid orange;
+}
+.part1 button{
+    width: 250px;
+    height: 100px;
+    background: transparent;
+    margin-top: 10px;
+    font-size: 24px;
+    font-weight: 500;
+    border: transparent;
+    border-bottom: 2px solid;
+}
+.part1 button:hover{
+        color: orange;
+}
+.container h1{
+    font-weight: 900;
+}
+#new img{
+    width: 400px;
+    height: 400px;
+    margin: 20px;
+    margin-left: 100px;
+
+}
+#new p{
+    margin-top: 100px;
+}
+#new1 {
+    border-right: 2px solid grey;
+}
+#new1 h1{
+    color: green;
+}
+#team button{
+    width: 200px;
+    height: 50px;
+    border-radius: 30px;
+    background-color: orangered;
+    color: white;
+    font-weight: 700;
+    margin-bottom: 100px;
+    margin-right: 30px;
+}
+#team img:hover{
+    box-shadow: 5px 5px 5px grey;
+}
+#blog img{
+    border-radius: 40px;
+}
+#blog figure{
+    width: 100%;
+    height: 450px;
+    border: 2px solid grey;
+    border-radius: 40px;
+
+}
+figure .btn{
+    margin-top: 45px;
+    background-color: lightgoldenrodyellow;
+    color: orangered;
+    font-weight: 800;
+    border: 0%;
+}
+#code{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+#foot{
+    display: flex;
+    flex-wrap: wrap;
+    border-bottom: 2px solid orangered;
+}
+#footer{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+#footer{
+   background-color: rgba(211, 211, 211, 0.445);
+}
+#foot h6{
+    color: gray;
+}
+#foot h6:hover{
+    color: black;
+}

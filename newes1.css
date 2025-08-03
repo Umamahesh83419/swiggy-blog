@@ -1,0 +1,48 @@
+.nav-link{
+    font-size: 16px;
+    font-weight: 600;
+}
+.nav-link:hover{
+    color: orange;
+    border-bottom: 3px solid orange;
+}
+#about{
+    color: orangered;
+    border-bottom: 2px solid orangered;
+}
+.press img{
+    width: 100%;
+    height: 60vh;
+    margin-top: 50px;
+}
+.press h1{
+    font-weight: 900;
+    margin-top: 100px;
+    border-bottom: 3px solid black;
+}
+#code{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+#foot{
+    display: flex;
+    flex-wrap: wrap;
+    border-bottom: 2px solid orangered;
+}
+#footer{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+#footer{
+   background-color: rgba(211, 211, 211, 0.445);
+}
+#foot h6{
+    color: gray;
+}
+#foot h6:hover{
+    color: black;
+}
